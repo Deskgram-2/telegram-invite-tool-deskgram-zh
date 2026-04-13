@@ -1,0 +1,70 @@
+# Deskgram 2 邀请模块
+
+邀请模块用于把准备好的 Telegram 用户批量邀请进群组或频道。它把线程控制、限额、FloodWait 保护、验证和账号分配整合在一个流程里，适合作为受众收集之后的下一步。
+
+[Deskgram 2 中文总览](https://github.com/Deskgram-2/deskgram-2-telegram-automation-zh) | [官网](https://deskgram2.com/) | [Telegram Bot](https://t.me/DG2welcomebot) | [Web Preview](https://deskgram2.com/web-preview)
+
+## 模块简介
+
+| 参数 | 内容 |
+|---|---|
+| 核心任务 | 批量邀请用户加入 Telegram 群组和频道 |
+| 受众来源 | 预先准备好的用户名列表或受众基础 |
+| 安全层 | FloodWait 控制、限额、验证、账号轮换 |
+| 适用场景 | 群组增长、频道增长、私域导入 |
+| 关联模块 | 受众收集、账号面板、代理管理 |
+
+## 模块能力
+
+- 批量邀请用户加入群组和频道；
+- 支持公开和私有邀请场景；
+- 在多个账号之间分配邀请负载；
+- 使用排除规则和黑名单；
+- 验证用户是否已成功加入；
+- 保留日志和统计数据。
+
+## 快速开始
+
+1. 选择目标群组或频道。
+2. 导入接收者列表。
+3. 配置线程、限额和延迟。
+4. 需要时启用验证和安全规则。
+5. 分配账号并启动任务。
+
+## 适合在什么情况下使用
+
+- 当受众基础已经提前准备好；
+- 当邀请需要分摊到多个账号；
+- 当 FloodWait 保护和清晰统计都很重要；
+- 当邀请是受众收集之后的自然下一步。
+
+## 相比手动邀请更方便的地方
+
+| 手动方式 | Deskgram 2 邀请模块 |
+|---|---|
+| 逐个邀请速度很慢 | 支持多线程工作流 |
+| Flood 限制难以跟踪 | 限额和保护可提前配置 |
+| 缺少统一的任务视图 | 内置统计和日志 |
+| 排除规则维护麻烦 | 支持黑名单和手动排除 |
+| 多账号扩展很混乱 | 天然适合账号网格 |
+
+## 相关仓库
+
+- [Deskgram 2 中文总览](https://github.com/Deskgram-2/deskgram-2-telegram-automation-zh)
+- [受众收集](https://github.com/Deskgram-2/telegram-audience-parser-deskgram-zh)
+- [账号面板](https://github.com/Deskgram-2/telegram-account-manager-deskgram-zh)
+- [代理管理](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-zh)
+
+## FAQ
+
+### 常见的接收者格式有哪些？
+
+通常使用 `@username`、`username` 或数字 Telegram ID。
+
+### 遇到 FloodWait 应该怎么办？
+
+把限额和延迟设置得更保守，并在需要时启用账号轮换。
+
+### 邀请基础最好从哪里来？
+
+最自然的方式是使用受众收集模块整理好的基础。
