@@ -31,6 +31,14 @@
 4. 需要时启用验证和安全规则。
 5. 分配账号并启动任务。
 
+## 邀请前后常见的衔接模块
+
+- [受众收集](https://github.com/Deskgram-2/telegram-audience-parser-deskgram-zh)，如果要先整理出适合邀请的用户基础；
+- [账号面板](https://github.com/Deskgram-2/telegram-account-manager-deskgram-zh)，如果账号需要先完成分组和准备；
+- [代理管理](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-zh)，如果在负载下需要更稳定的基础设施；
+- [加群模块](https://github.com/Deskgram-2/telegram-join-groups-deskgram-zh)，如果邀请只是社区增长链条中的一环；
+- [任务管理器](https://github.com/Deskgram-2/telegram-task-manager-deskgram-zh)，如果你要持续观察启动、失败和整体执行进度。
+
 ## 适合在什么情况下使用
 
 - 当受众基础已经提前准备好；
@@ -54,6 +62,8 @@
 - [受众收集](https://github.com/Deskgram-2/telegram-audience-parser-deskgram-zh)
 - [账号面板](https://github.com/Deskgram-2/telegram-account-manager-deskgram-zh)
 - [代理管理](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-zh)
+- [加群模块](https://github.com/Deskgram-2/telegram-join-groups-deskgram-zh)
+- [任务管理器](https://github.com/Deskgram-2/telegram-task-manager-deskgram-zh)
 
 ## FAQ
 
