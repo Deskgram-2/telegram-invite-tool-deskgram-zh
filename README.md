@@ -56,6 +56,22 @@
 | 排除规则维护麻烦 | 支持黑名单和手动排除 |
 | 多账号扩展很混乱 | 天然适合账号网格 |
 
+## 适用场景
+
+- 在 [受众收集](https://github.com/Deskgram-2/telegram-audience-parser-deskgram-zh) 之后，基于准备好的受众基础做群组或频道增长；
+- 在 [账号面板](https://github.com/Deskgram-2/telegram-account-manager-deskgram-zh) 和 [代理管理](https://github.com/Deskgram-2/telegram-proxy-manager-deskgram-zh) 完成准备后，再启动邀请流程；
+- 把邀请作为更大社区增长链条中的第二步，并与 [加群模块](https://github.com/Deskgram-2/telegram-join-groups-deskgram-zh) 形成衔接；
+- 在大规模邀请时利用多账号分摊负载，同时保留限额和验证可见性。
+
+## 该选哪个：邀请模块还是私信群发
+
+| 如果你的目标是 | 更适合哪个 |
+|---|---|
+| 直接把用户导入群组或频道 | `邀请模块` |
+| 先做直接触达和沟通 | [私信群发](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram-zh) |
+| 基于已整理的受众基础推动社区增长 | `邀请模块` |
+| 先建立更柔和的预热沟通层 | [私信群发](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram-zh) |
+
 ## 相关仓库
 
 - [Deskgram 2 中文总览](https://github.com/Deskgram-2/deskgram-2-telegram-automation-zh)
