@@ -72,6 +72,29 @@
 | 基于已整理的受众基础推动社区增长 | `邀请模块` |
 | 先建立更柔和的预热沟通层 | [私信群发](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram-zh) |
 
+## 该选哪个：邀请模块还是批量订阅
+
+| 如果你的目标是 | 更适合哪个 |
+|---|---|
+| 把外部用户直接导入群组或频道 | `邀请模块` |
+| 先让自己的账号进入目标环境 | [批量订阅](https://github.com/Deskgram-2/telegram-join-groups-deskgram-zh) |
+| 做两步式增长路线 | 先批量订阅，再邀请 |
+| 只想先准备环境，不想碰外部用户 | [批量订阅](https://github.com/Deskgram-2/telegram-join-groups-deskgram-zh) |
+
+## 场景 FAQ
+
+### 什么时候更适合先订阅或先准备账号，而不是直接启动邀请？
+
+当账号网格还比较新、环境不稳定，或者增长路线并不只是一个单步动作时，更适合先做 [批量订阅](https://github.com/Deskgram-2/telegram-join-groups-deskgram-zh) 或其他基础准备，再进入邀请流程。
+
+### 什么时候邀请更适合作为私聊之后的第二步？
+
+当用户需要先建立上下文，或者这批受众还比较冷的时候。此时 [私信群发](https://github.com/Deskgram-2/telegram-direct-messaging-deskgram-zh) -> 邀请 往往比直接发邀请更自然。
+
+### 邀请效果通常最受什么影响？
+
+最常见的影响因素是受众质量、账号状态、限额、基础设施，以及邀请是否被放进合理的更大工作流里，而不是孤立执行。
+
 ## 相关仓库
 
 - [Deskgram 2 中文总览](https://github.com/Deskgram-2/deskgram-2-telegram-automation-zh)
