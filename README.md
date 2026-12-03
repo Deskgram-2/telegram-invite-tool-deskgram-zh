@@ -13,6 +13,14 @@
 
 
 
+## 界面截图
+
+![邀请模块界面](assets/screenshots/invite__main__zh.png)
+
+![目标用户列表](assets/screenshots/invite__target-list__zh.png)
+
+![邀请验证](assets/screenshots/invite__verification__zh.png)
+
 ## 模块简介
 
 | 参数 | 内容 |
